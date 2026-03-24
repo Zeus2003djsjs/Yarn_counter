@@ -1,0 +1,14 @@
+{
+  "name": "scrim-s03i8nc",
+  "version": "1.0.0",
+  "description": "Install the dependencies and run the project",
+  "main": "index.js",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "*"
+  }
+}
